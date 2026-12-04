@@ -1,0 +1,32 @@
+===== vs B1 megaphone/mime =====
+  R1 brief-order (bobot [5, 4, 3, 2, 1]) baseline 73 | A:66 KALAH | B:75 MENANG | C:71 KALAH | D:65 KALAH | E:68 KALAH | F:62 KALAH
+  R2 conviction+timing (bobot [4, 5, 4, 3, 1]) baseline 83 | A:73 KALAH | B:85 MENANG | C:80 KALAH | D:72 KALAH | E:76 KALAH | F:68 KALAH
+  R3 originality+economy (bobot [3, 3, 3, 5, 4]) baseline 82 | A:79 KALAH | B:90 MENANG | C:87 MENANG | D:75 KALAH | E:84 MENANG | F:76 KALAH
+
+===== vs B2 watch/mayfly =====
+  R1 brief-order (bobot [5, 4, 3, 2, 1]) baseline 73 | A:66 KALAH | B:75 MENANG | C:71 KALAH | D:65 KALAH | E:68 KALAH | F:62 KALAH
+  R2 conviction+timing (bobot [4, 5, 4, 3, 1]) baseline 82 | A:73 KALAH | B:85 MENANG | C:80 KALAH | D:72 KALAH | E:76 KALAH | F:68 KALAH
+  R3 originality+economy (bobot [3, 3, 3, 5, 4]) baseline 85 | A:79 KALAH | B:90 MENANG | C:87 MENANG | D:75 KALAH | E:84 KALAH | F:76 KALAH
+
+===== vs B3 lifejacket/fish =====
+  R1 brief-order (bobot [5, 4, 3, 2, 1]) baseline 68 | A:66 KALAH | B:75 MENANG | C:71 MENANG | D:65 KALAH | E:68 SERI | F:62 KALAH
+  R2 conviction+timing (bobot [4, 5, 4, 3, 1]) baseline 76 | A:73 KALAH | B:85 MENANG | C:80 MENANG | D:72 KALAH | E:76 SERI | F:68 KALAH
+  R3 originality+economy (bobot [3, 3, 3, 5, 4]) baseline 78 | A:79 MENANG | B:90 MENANG | C:87 MENANG | D:75 KALAH | E:84 MENANG | F:76 KALAH
+
+Panjang karakter (gate 1-199):
+  A: 87 chars — Alarm clock, $15 — because even the rooster who wakes the whole farm deserves a lie-in.
+  B: 91 chars — Fire extinguisher, $29 — for the dragon whose own breath keeps setting the curtains alight.
+  C: 67 chars — Tanning bed, $59 — a healthy glow for the ghost, no pulse required.
+  D: 84 chars — Watch, $45 — for the sundial, it tells the time even when the sun takes the day off.
+  E: 79 chars — Speedboat, $2,499 — for the snail, cross the garden pond before lunch for once.
+  F: 78 chars — Gym membership, $19 a month — for the sloth, move at your own pace, literally.
+  B1 megaphone/mime: 143 chars
+  B2 watch/mayfly: 79 chars
+  B3 lifejacket/fish: 93 chars
+
+Keputusan: B menang 3/3 ronde vs KETIGA baseline live terkuat (B1, B2, B3).
+A kalah R1/R2 (k2/k3 lebih lemah), C kalah R1/R2 (k2 nudge lebih lemah),
+D kalah semua ronde, E menang hanya R3, F kalah semua ronde.
+B satu-satunya kandidat 5/5/5/5/5: pitch on-subject, conviction penuh
+(barang + harga + alasan), timing (punch di kata terakhir), original
+(dragon+extinguisher segar, tidak ada di 3088 submission), ekonomis 91 chars.
